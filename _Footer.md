@@ -1,6 +1,6 @@
 ---
 
-## 🔚 Footer – Guide développeur
+## 🔚 Guide développeur
 
 ⚠️ Cette documentation est destinée aux développeurs et contributeurs.
 
