@@ -1,3 +1,5 @@
 Welcome to the pafluche_Cronix wiki!
 
-### [[Guide utilisateur]]
+#### [[Accueil]]
+#### [[Guide utilisateur]]
+#### [[Guide développeur]]
