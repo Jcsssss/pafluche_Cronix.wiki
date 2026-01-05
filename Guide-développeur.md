@@ -1,5 +1,3 @@
-# GUIDE DEVELOPPEUR
-
 ## Vue d'ensemble du projet
 
 Ce programme est un analyseur et gestionnaire d'emplois du temps au format CRU (Course Resource Usage). Il s'agit d'une application en ligne de commande (CLI) développée en Node.js qui permet de parser, analyser et manipuler des fichiers d'emplois du temps.
