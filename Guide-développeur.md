@@ -467,7 +467,7 @@ while (FileManager.hasNext()) {
 ### 4. Algorithme de détection de chevauchements
 
 L'algorithme dans `CreneauEnseignement.doesntOverlap()` vérifie:
-1. Les créneaux sont dans la même salle (sauf EXT1)
+1. Les créneaux sont dans la même salle
 2. Les créneaux sont le même jour
 3. Les heures ne se chevauchent pas
 
@@ -524,12 +524,12 @@ Pour contribuer au projet:
 
 - [Documentation Caporal.js](https://github.com/mattallty/Caporal.js)
 - [RFC 5545 - iCalendar](https://datatracker.ietf.org/doc/html/rfc5545)
-- [Jasmine Documentation](https://jasmine.github.io/)
-- [Vega Documentation](https://vega.github.io/vega/)
+- [Documentation Jasmine](https://jasmine.github.io/)
+- [Documentation Vega](https://vega.github.io/vega/)
 
 ## Support
 
-Pour toute question ou problème:
+Pour toute question ou problème :
 - Ouvrir une issue sur GitHub
 - Consulter la documentation dans le Wiki
 - Vérifier les tests existants pour des exemples d'utilisation
