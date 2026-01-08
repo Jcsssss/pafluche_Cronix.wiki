@@ -6,8 +6,10 @@ Se placer dans le dossier « GL02_pafluche » pour exécuter les commandes.
 ## Installations
 
 Pour que le logiciel fonctionne, il est nécessaire d’installer npm, Vega, Vega-Lite, et Canvas.
-Voici la liste des commandes à saisir une fois que l’on se trouve dans le bon répertoire : 
+Voici la liste des commandes à saisir une fois que l’on se trouve dans le bon répertoire :
+ 
 `npm install`
+
 `npm install vega vega-lite canvas`
 
 ## Comment utiliser le logiciel après l’installation ?
@@ -16,23 +18,25 @@ Pour utiliser le logiciel, il suffit d’exécuter les commandes du logiciel cor
 
 ## Fonctions du logiciel
 
-Les principales fonctions du logiciel sont les suivantes :
-•	Vérifier si un fichier est au format CRU
-•	Trouver toutes salles utilisées pour un cours donné
-•	Afficher la capacité maximale d’une salle en terme de places
-•	Afficher les créneaux pour lesquels une salle est disponible
-•	Afficher quelles salles sont disponibles pour un créneau et un jour donnés
-•	Générer un fichier iCalendar dans lequel est écrit l’emploi du temps de l’utilisateur
-•	Visualiser le taux d’occupation des salles
-•	Trier les salles par capacité maximale
+Les principales fonctions du logiciel sont les suivantes : 
+* Vérifier si un fichier est au format CRU
+* Trouver toutes salles utilisées pour un cours donné
+* Afficher la capacité maximale d’une salle en terme de places
+* Afficher les créneaux pour lesquels une salle est disponible
+* Afficher quelles salles sont disponibles pour un créneau et un jour donnés
+* Générer un fichier iCalendar dans lequel est écrit l’emploi du temps de l’utilisateur
+* Visualiser le taux d’occupation des salles
+* Trier les salles par capacité maximale
 
 ## Syntaxe des commandes
 
 ### Syntaxe générale : 
 
 caporalCli.js <command> [ARGUMENTS] [OPTIONS]
-Syntaxe des commandes et explications :
- find_room                            Find all the rooms used by <courseName>
+
+### Syntaxe des commandes et explications :
+
+    find_room                            Find all the rooms used by <courseName>
         argument: <courseName>           The course's name
 
     find_room_size                       Find the maximum capacity of <room>
