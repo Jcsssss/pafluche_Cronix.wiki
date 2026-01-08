@@ -8,16 +8,50 @@ Ce programme est un analyseur et gestionnaire d'emplois du temps au format CRU (
 ```
 GL02_pafluche/
 ├── caporalCli.js           # Point d'entrée de l'application CLI
-├── CruParser.js            # Analyseur syntaxique pour le format CRU
 ├── Cours.js                # Classe représentant un cours
 ├── CreneauEnseignement.js  # Classe représentant un créneau d'enseignement
-├── HeureMinute.js          # Classe pour manipuler les heures
+├── CruParser.js            # Analyseur syntaxique pour le format CRU
 ├── FileManager.js          # Gestionnaire de fichiers
+├── HeureMinute.js          # Classe pour manipuler les heures
+├── testCruParser.js        # Script de test du parser
+├── package.json            # Configuration npm et dépendances
+├── package-lock.json       # Verrouillage des versions de dépendances
+├── README.md               # Documentation utilisateur
+│
+├── node_modules/           # Dépendances npm (généré)
+│
 ├── SujetA_data/            # Données de test organisées par ordre alphabétique
+│   ├── AB/
+│   │   └── edt.cru        # Cours commençant par A ou B
+│   ├── CD/
+│   │   └── edt.cru        # Cours commençant par C ou D
+│   ├── EF/
+│   │   └── edt.cru        # Cours commençant par E ou F
+│   ├── GH/
+│   │   └── edt.cru        # Cours commençant par G ou H
+│   ├── IJ/
+│   │   └── edt.cru        # Cours commençant par I ou J
+│   ├── KL/
+│   │   └── edt.cru        # Cours commençant par K ou L
+│   ├── MN/
+│   │   └── edt.cru        # Cours commençant par M ou N
+│   ├── OP/
+│   │   └── edt.cru        # Cours commençant par O ou P
+│   ├── QR/
+│   │   └── edt.cru        # Cours commençant par Q ou R
+│   └── ST/
+│       └── edt.cru        # Cours commençant par S ou T
+│
 ├── overlappedData/         # Données de test avec chevauchements
+│   └── [même structure que SujetA_data]
+│
 └── spec/                   # Tests unitaires Jasmine
+    ├── support/            # Configuration Jasmine
+    ├── Cours_spec.js       # Tests de la classe Cours
+    ├── CreneauEnseignement_spec.js  # Tests de la classe CreneauEnseignement
+    ├── FileManager_spec.js # Tests du gestionnaire de fichiers
+    └── HeureMinute_spec.js # Tests de la classe HeureMinute
 ```
-
 ## Classes principales
 
 ### 1. HeureMinute
@@ -457,21 +491,13 @@ END:VEVENT
 END:VCALENDAR
 ```
 
-## Limitations connues
-
-1. **Fonctionnalité 10 non implémentée** : L'interface interactive avancée n'a pas été développée
-2. **Salles externes** : Les salles "EXT1" ne sont pas vérifiées pour les chevauchements
-3. **Jours de la semaine** : Seuls L, MA, ME, J, V, S sont supportés (pas de dimanche)
-4. **Format des heures** : Les heures doivent être au format HH:MM
-
 ## Évolutions futures possibles
 
 1. Support d'une interface web
-2. Export vers d'autres formats (PDF, Excel)
+2. Export vers d'autres formats (PDF, Excel...)
 3. Algorithmes d'optimisation d'emploi du temps
 4. Gestion des contraintes d'enseignants
 5. Détection de conflits d'étudiants
-6. API REST pour intégration externe
 7. Système de notifications
 8. Support multilingue
 
