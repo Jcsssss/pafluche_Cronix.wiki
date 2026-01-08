@@ -1,4 +1,4 @@
-Bienvenue dans le Wiki de pafluche_Cronix !
+Bienvenue dans le Wiki de pafluche_Cronix ! #ProjetGL02A25SujetA
 
 Dans ce Wiki, nous mettons à disposition :
 - un guide développeur,
