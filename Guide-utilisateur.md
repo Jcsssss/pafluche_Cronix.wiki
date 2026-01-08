@@ -1,16 +1,21 @@
-Guide utilisateur
+## Utilisation
 
-Utilisation
 Avant d’utiliser le logiciel, il est nécessaire d’effectuer quelques installations.
 Se placer dans le dossier « GL02_pafluche » pour exécuter les commandes.
-Installations
+
+## Installations
+
 Pour que le logiciel fonctionne, il est nécessaire d’installer npm, Vega, Vega-Lite, et Canvas.
 Voici la liste des commandes à saisir une fois que l’on se trouve dans le bon répertoire : 
-npm install
-npm install vega vega-lite canvas
-Comment utiliser le logiciel après l’installation ?
+`npm install`
+`npm install vega vega-lite canvas`
+
+## Comment utiliser le logiciel après l’installation ?
+
 Pour utiliser le logiciel, il suffit d’exécuter les commandes du logiciel correspondant aux actions que l’on veut effectuer. Pour cela, il faut connaître les commandes et leur syntaxe. 
-Fonctions du logiciel
+
+## Fonctions du logiciel
+
 Les principales fonctions du logiciel sont les suivantes :
 •	Vérifier si un fichier est au format CRU
 •	Trouver toutes salles utilisées pour un cours donné
@@ -20,8 +25,11 @@ Les principales fonctions du logiciel sont les suivantes :
 •	Générer un fichier iCalendar dans lequel est écrit l’emploi du temps de l’utilisateur
 •	Visualiser le taux d’occupation des salles
 •	Trier les salles par capacité maximale
-Syntaxe des commandes
-Syntaxe générale : 
+
+## Syntaxe des commandes
+
+### Syntaxe générale : 
+
 caporalCli.js <command> [ARGUMENTS] [OPTIONS]
 Syntaxe des commandes et explications :
  find_room                            Find all the rooms used by <courseName>
