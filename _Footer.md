@@ -6,5 +6,5 @@
 - Public cible : utilisateurs & développeurs
 - Dernière mise à jour : 2026-01-05
 
-Pour l’utilisation du logiciel, voir le [[Guide utilisateur]].
-Si vous êtes développeur, voir le [[Guide développeur]].
+Pour **l’utilisation** du logiciel, voir le [[Guide utilisateur]].
+Si vous êtes **développeur**, voir le [[Guide développeur]]. Retourner à l'**accueil** : [[Accueil]].
