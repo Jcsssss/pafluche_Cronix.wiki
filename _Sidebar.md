@@ -6,3 +6,6 @@
 
 ## 👨‍💻 Guide développeur
 - [[Guide développeur]]
+
+## Plan de tests
+- [[Plan de tests]]
